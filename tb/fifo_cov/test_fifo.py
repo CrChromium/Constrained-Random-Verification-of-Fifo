@@ -10,6 +10,13 @@ from models.fifo_model import FifoModel
 from monitor import FifoMonitor
 from driver import FifoDriver
 from scoreboard import FifoScoreboard
+from coverage import report_coverage, coverage_db
+
+import os
+import vsc
+
+from collections import Counter
+from crv.transactions import FifoTransaction
 
 WIDTH, DEPTH = 8, 8
 random.seed(5)
@@ -137,3 +144,72 @@ async def test_random(dut): #Simultaneous read/write
     
 
     await run_sequence(drv, mon, sb, seq)
+
+@cocotb.test()
+async def test_constrained_random(dut):
+
+    drv = FifoDriver(dut)
+    await drv.reset()
+
+    mon, sb = FifoMonitor(dut), FifoScoreboard()
+
+    seed = int(os.getenv("FIFO_SEED", "42"))
+    cycles = int(os.getenv("FIFO_CYCLES", "1000"))
+
+    rng = random.Random(seed)
+
+    modes = {
+        "Balanced": FifoTransaction(WIDTH, (10, 35, 35, 20)),
+        "Fill": FifoTransaction(WIDTH, (5, 5, 80, 10)),
+        "Drain": FifoTransaction(WIDTH, (5, 80, 5, 10)),
+        "Simultaneous": FifoTransaction(WIDTH, (5, 10, 10, 75))
+    }
+
+    for i, transaction in enumerate(modes.values()):
+        transaction.set_randstate(
+            vsc.RandState.mkFromSeed(seed + i)
+        )
+
+    occupancy = Counter()
+    operations = Counter()
+
+    mode = "balanced"
+
+    for i in range(cycles):
+
+        # Select a mode every 16 transactions.
+        if i % 16 == 0:
+            mode = rng.choice(list(modes))
+
+        transaction = modes[mode]
+        transaction.randomize()
+
+        wr, rd, data = transaction.get_transaction()
+
+        # Record occupancy before the operation.
+        occupancy[sb.model.count] += 1
+        operations[(wr, rd)] += 1
+
+        await drv.cycle(wr, rd, data)
+
+        obs = mon.capture()
+        sb.update(obs)
+
+        if (i + 1) % 100 == 0:
+            percentage = coverage_db["fifo"].cover_percentage
+
+            dut._log.info(
+                f"Transactions: {i + 1}, "
+                f"Coverage: {percentage:.2f}%"
+            )
+
+    dut._log.info(f"Seed: {seed}")
+    dut._log.info(f"Transactions: {cycles}")
+
+    for count in range(DEPTH + 1):
+        dut._log.info(
+            f"Occupancy {count}: {occupancy[count]} cycles"
+        )
+
+    dut._log.info(f"Operations: {dict(operations)}")
+    report_coverage(dut._log)

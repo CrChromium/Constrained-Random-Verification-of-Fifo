@@ -1,0 +1,204 @@
+fifo:
+  cover_percentage: 91.95
+  coverage: 80
+  size: 87
+  type: <class 'cocotb_coverage.coverage.CoverItem'>
+fifo.dropped_write:
+  at_least: 1
+  bins:_hits:
+    false: 1871
+    true: 200
+  cover_percentage: 100.0
+  coverage: 2
+  size: 2
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+fifo.effective:
+  at_least: 1
+  bins:_hits:
+    0: 639
+    1: 513
+    2: 537
+    3: 382
+  cover_percentage: 100.0
+  coverage: 4
+  size: 4
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+fifo.ignored_read:
+  at_least: 1
+  bins:_hits:
+    false: 1853
+    true: 218
+  cover_percentage: 100.0
+  coverage: 2
+  size: 2
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+fifo.logical_wrap:
+  at_least: 1
+  bins:_hits:
+    read: 57
+    read_with_write: 53
+    write: 65
+    write_with_read: 48
+  cover_percentage: 100.0
+  coverage: 4
+  size: 4
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+fifo.occ_x_effective:
+  at_least: 1
+  bins:_hits:
+    ('empty', 0): 190
+    ('empty', 2): 121
+    ('full', 0): 185
+    ('full', 1): 65
+    ('middle', 0): 162
+    ('middle', 1): 287
+    ('middle', 2): 271
+    ('middle', 3): 229
+    ('near_empty', 0): 85
+    ('near_empty', 1): 116
+    ('near_empty', 2): 79
+    ('near_empty', 3): 80
+    ('near_full', 0): 17
+    ('near_full', 1): 45
+    ('near_full', 2): 66
+    ('near_full', 3): 73
+  cover_percentage: 100.0
+  coverage: 16
+  size: 16
+  type: <class 'cocotb_coverage.coverage.CoverCross'>
+  weight: 1
+fifo.occ_x_request:
+  at_least: 1
+  bins:_hits:
+    ('empty', 0): 31
+    ('empty', 1): 159
+    ('empty', 2): 62
+    ('empty', 3): 59
+    ('full', 0): 15
+    ('full', 1): 35
+    ('full', 2): 170
+    ('full', 3): 30
+    ('middle', 0): 162
+    ('middle', 1): 287
+    ('middle', 2): 271
+    ('middle', 3): 229
+    ('near_empty', 0): 85
+    ('near_empty', 1): 116
+    ('near_empty', 2): 79
+    ('near_empty', 3): 80
+    ('near_full', 0): 17
+    ('near_full', 1): 45
+    ('near_full', 2): 66
+    ('near_full', 3): 73
+  cover_percentage: 100.0
+  coverage: 20
+  size: 20
+  type: <class 'cocotb_coverage.coverage.CoverCross'>
+  weight: 1
+fifo.occupancy:
+  at_least: 1
+  bins:_hits:
+    empty: 311
+    full: 250
+    middle: 949
+    near_empty: 360
+    near_full: 201
+  cover_percentage: 100.0
+  coverage: 5
+  size: 5
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+fifo.read_burst:
+  at_least: 1
+  bins:_hits:
+    1: 408
+    2: 197
+    4: 57
+    8: 16
+  cover_percentage: 100.0
+  coverage: 4
+  size: 4
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+fifo.request:
+  at_least: 1
+  bins:_hits:
+    0: 310
+    1: 642
+    2: 648
+    3: 471
+  cover_percentage: 100.0
+  coverage: 4
+  size: 4
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+fifo.reset_occupancy:
+  at_least: 1
+  bins:_hits:
+    empty: 0
+    full: 0
+    partial: 0
+  cover_percentage: 0.0
+  coverage: 0
+  size: 3
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+fifo.reset_request:
+  at_least: 1
+  bins:_hits:
+    0: 0
+    1: 0
+    2: 0
+    3: 0
+  cover_percentage: 0.0
+  coverage: 0
+  size: 4
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+fifo.transition:
+  at_least: 1
+  bins:_hits:
+    (0, 0): 190
+    (0, 1): 121
+    (1, 0): 116
+    (1, 2): 79
+    (2, 1): 75
+    (6, 7): 47
+    (7, 6): 45
+    (7, 8): 66
+    (8, 7): 65
+    (8, 8): 185
+  cover_percentage: 100.0
+  coverage: 10
+  size: 10
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+fifo.write_burst:
+  at_least: 1
+  bins:_hits:
+    1: 422
+    2: 202
+    4: 60
+    8: 15
+  cover_percentage: 100.0
+  coverage: 4
+  size: 4
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+fifo.write_data:
+  at_least: 1
+  bins:_hits:
+    alternating: 7
+    ones: 2
+    other: 857
+    walking_one: 41
+    zero: 12
+  cover_percentage: 100.0
+  coverage: 5
+  size: 5
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
