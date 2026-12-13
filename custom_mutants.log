@@ -1,0 +1,21 @@
+[baseline] running clean rv32i_core.sv through riscv ...
+  clean RTL: 18 tests passed.
+
+  [found  ] or_clears_bit0       (test-failed)  -- F4, F8: the OR result always has bit 0 clear (or and ori wrong for odd results)
+  [found  ] jal_backward_wrong   (test-failed)  -- F12: a jal with a negative offset uses the wrong immediate
+  [found  ] beq_taken_always     (test-failed)  -- F11: beq is always taken, even when the registers differ
+  [found  ] add>>4               (test-failed)  -- F1: add is truncated by 16 bits
+  [found  ] sub_reversed         (test-failed)  -- F2: sub operands are swapped
+  [found  ] andClearMSB          (test-failed)  -- F3, F7: and clears the MSB
+  [found  ] xorIsOr              (test-failed)  -- F5: xor acts as or
+  [found  ] addi0Extend          (test-failed)  -- F6: addi immediate is zero-extended instead of sign-extended
+  [found  ] lw_no_writeback      (test-failed)  -- F9: lw uses calculated address instead of memory data
+  [found  ] sw_no_write          (test-failed)  -- F10: sw does not write to memory
+  [found  ] nop_writes           (test-failed)  -- F13: nop allows writes
+  [found  ] x0Is1                (test-failed)  -- F14: x0 is always 1 instead of 0 for rs1
+  [found  ] memoryAddressWrapFail (test-failed)  -- F15: memory address fails to wrap correctly.
+  [found  ] pc_reset_4           (test-failed)  -- F16: pc starts at 4 instead of 0
+  [found  ] andiisOr             (test-failed)  -- F7: andi acts as ori
+  [found  ] oriisAndi            (test-failed)  -- F8: ori acts as andi
+
+==== found/total = 16/16  =  100.0%  (threshold 90%) ====

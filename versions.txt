@@ -1,0 +1,26 @@
+=== scratch ===
+[0;32mOK[0m   scratch: /home/caden-roell/.vvtemp is writable ('just clean-tmp' empties it)
+
+=== CRAFT V&V toolchain ===
+[0;32mOK[0m   verilator: Verilator 5.050 2026-07-01 rev v5.050-60-g3d2421f3b
+[0;32mOK[0m   iverilog: Icarus Verilog version 12.0 (stable) ()
+[0;32mOK[0m   yosys: Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+[0;32mOK[0m   z3: Z3 version 4.13.3 - 64 bit
+[0;32mOK[0m   sby: Traceback (most recent call last):
+[0;32mOK[0m   gtkwave: waveviewer
+[0;32mOK[0m   just: just 1.45.0
+
+=== Python stack ===
+python: Python 3.14.4;  venv: /home/caden-roell/.venv/craft-vv
+[0;32mOK[0m   cocotb: 2.1.0
+[0;31mMISS[0m python:cocotb_coverage (needed for Wk6)
+[0;31mMISS[0m python:vsc (needed for Wk5)
+[0;31mMISS[0m python:pyuvm (needed for Wk9-10)
+[0;31mMISS[0m python:yaml (needed for harness)
+
+=== lecture-demo premises ===
+[0;33mopt[0m  wk5-dist-guard (install pyvsc first)
+
+=== end-to-end smoke (ALU under icarus) ===
+[0;32mOK[0m   smoke: ALU starter testbench passes
+=== done ===

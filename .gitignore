@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.craft-vv/
+capstone/
+demos/
+formal/
+
+# Setup
+*.sh
+
+
+# Simulation artifacts
+sim_build/
+results.xml
+*.vcd
+*.fst
+
+# Editor files
+.vscode/
+.idea/
+
+# Logs
+baseline_mutants.log
+released_mutants.log
+security.log
+
+
+# Temporary files
+*.swp
+*.tmp

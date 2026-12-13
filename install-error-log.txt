@@ -1,0 +1,207 @@
+Collecting cocotb==1.9.2 (from -r requirements.txt (line 4))
+  Using cached cocotb-1.9.2.tar.gz (300 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting cocotb-bus (from -r requirements.txt (line 5))
+  Using cached cocotb_bus-0.3.0-py3-none-any.whl.metadata (874 bytes)
+Collecting cocotb-coverage (from -r requirements.txt (line 6))
+  Using cached cocotb_coverage-2.0-py3-none-any.whl.metadata (4.5 kB)
+Collecting pyuvm==2.9.1 (from -r requirements.txt (line 7))
+  Using cached pyuvm-2.9.1-py3-none-any.whl.metadata (20 kB)
+Collecting pyvsc==0.9.5.27214109393 (from -r requirements.txt (line 14))
+  Using cached pyvsc-0.9.5.27214109393-py2.py3-none-any.whl.metadata (962 bytes)
+Collecting pytest (from -r requirements.txt (line 15))
+  Using cached pytest-9.1.1-py3-none-any.whl.metadata (7.6 kB)
+Collecting pyyaml (from -r requirements.txt (line 16))
+  Using cached pyyaml-6.0.3-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.4 kB)
+Collecting find_libpython (from cocotb==1.9.2->-r requirements.txt (line 4))
+  Using cached find_libpython-0.5.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting pyboolector>=3.2.2 (from pyvsc==0.9.5.27214109393->-r requirements.txt (line 14))
+  Using cached pyboolector-3.2.4.19342042739.tar.gz (21 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Discarding https://files.pythonhosted.org/packages/29/bf/15367b155a32452e8b6987ad08285460325aab53e3fb6a6f9ec387fccdec/pyboolector-3.2.4.19342042739.tar.gz (from https://pypi.org/simple/pyboolector/): Requested pyboolector>=3.2.2 from https://files.pythonhosted.org/packages/29/bf/15367b155a32452e8b6987ad08285460325aab53e3fb6a6f9ec387fccdec/pyboolector-3.2.4.19342042739.tar.gz (from pyvsc==0.9.5.27214109393->-r requirements.txt (line 14)) has inconsistent version: expected '3.2.4.19342042739', but metadata has '3.2.4'
+  Using cached pyboolector-3.2.4.19199673826.tar.gz (21 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Discarding https://files.pythonhosted.org/packages/68/b2/980f8b80bf64556ddbaff66e03a7d9bfdda8dac79fe8000cf9b846260a68/pyboolector-3.2.4.19199673826.tar.gz (from https://pypi.org/simple/pyboolector/): Requested pyboolector>=3.2.2 from https://files.pythonhosted.org/packages/68/b2/980f8b80bf64556ddbaff66e03a7d9bfdda8dac79fe8000cf9b846260a68/pyboolector-3.2.4.19199673826.tar.gz (from pyvsc==0.9.5.27214109393->-r requirements.txt (line 14)) has inconsistent version: expected '3.2.4.19199673826', but metadata has '3.2.4'
+  Using cached pyboolector-3.2.4.19199565967.tar.gz (21 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Discarding https://files.pythonhosted.org/packages/2a/78/d95039fef5a7faf751547fe1ccb2867332dc4a0b43f9984a425fc2945275/pyboolector-3.2.4.19199565967.tar.gz (from https://pypi.org/simple/pyboolector/): Requested pyboolector>=3.2.2 from https://files.pythonhosted.org/packages/2a/78/d95039fef5a7faf751547fe1ccb2867332dc4a0b43f9984a425fc2945275/pyboolector-3.2.4.19199565967.tar.gz (from pyvsc==0.9.5.27214109393->-r requirements.txt (line 14)) has inconsistent version: expected '3.2.4.19199565967', but metadata has '3.2.4'
+  Using cached pyboolector-3.2.4.20240823.1.tar.gz (21 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Discarding https://files.pythonhosted.org/packages/a2/d7/96832c80e8c6f35fcfc70dc43cc7cb77ccc0e536c9f032bbe4998bd7feb8/pyboolector-3.2.4.20240823.1.tar.gz (from https://pypi.org/simple/pyboolector/): Requested pyboolector>=3.2.2 from https://files.pythonhosted.org/packages/a2/d7/96832c80e8c6f35fcfc70dc43cc7cb77ccc0e536c9f032bbe4998bd7feb8/pyboolector-3.2.4.20240823.1.tar.gz (from pyvsc==0.9.5.27214109393->-r requirements.txt (line 14)) has inconsistent version: expected '3.2.4.20240823.1', but metadata has '3.2.4'
+  Using cached pyboolector-3.2.4.19.tar.gz (21 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Discarding https://files.pythonhosted.org/packages/eb/d3/6214ed2f320747ed357dbb06971527852376927ba3de113901df885c1419/pyboolector-3.2.4.19.tar.gz (from https://pypi.org/simple/pyboolector/): Requested pyboolector>=3.2.2 from https://files.pythonhosted.org/packages/eb/d3/6214ed2f320747ed357dbb06971527852376927ba3de113901df885c1419/pyboolector-3.2.4.19.tar.gz (from pyvsc==0.9.5.27214109393->-r requirements.txt (line 14)) has inconsistent version: expected '3.2.4.19', but metadata has '3.2.4'
+  Using cached pyboolector-3.2.3.20240822.20.tar.gz (21 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Discarding https://files.pythonhosted.org/packages/05/85/5f1dc3bd495f218df864f17a1e5bc50901b9b61a4281ca73f512f87b08b9/pyboolector-3.2.3.20240822.20.tar.gz (from https://pypi.org/simple/pyboolector/): Requested pyboolector>=3.2.2 from https://files.pythonhosted.org/packages/05/85/5f1dc3bd495f218df864f17a1e5bc50901b9b61a4281ca73f512f87b08b9/pyboolector-3.2.3.20240822.20.tar.gz (from pyvsc==0.9.5.27214109393->-r requirements.txt (line 14)) has inconsistent version: expected '3.2.3.20240822.20', but metadata has '3.2.3'
+  Using cached pyboolector-3.2.3.20240822.1.tar.gz (21 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Discarding https://files.pythonhosted.org/packages/e3/33/31c4d3adab5e1a0568b1970190e25e1e72f88c119787d35a035e3fb32559/pyboolector-3.2.3.20240822.1.tar.gz (from https://pypi.org/simple/pyboolector/): Requested pyboolector>=3.2.2 from https://files.pythonhosted.org/packages/e3/33/31c4d3adab5e1a0568b1970190e25e1e72f88c119787d35a035e3fb32559/pyboolector-3.2.3.20240822.1.tar.gz (from pyvsc==0.9.5.27214109393->-r requirements.txt (line 14)) has inconsistent version: expected '3.2.3.20240822.1', but metadata has '3.2.3'
+  Using cached PyBoolector-3.2.3.20240305.1.tar.gz (21 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Discarding https://files.pythonhosted.org/packages/27/c3/897087f7bf6ddfadc7dde21c4c38c6b0f0569e0ddff581265e4679a60ed9/PyBoolector-3.2.3.20240305.1.tar.gz (from https://pypi.org/simple/pyboolector/): Requested pyboolector>=3.2.2 from https://files.pythonhosted.org/packages/27/c3/897087f7bf6ddfadc7dde21c4c38c6b0f0569e0ddff581265e4679a60ed9/PyBoolector-3.2.3.20240305.1.tar.gz (from pyvsc==0.9.5.27214109393->-r requirements.txt (line 14)) has inconsistent version: expected '3.2.3.20240305.1', but metadata has '3.2.3'
+  Using cached PyBoolector-3.2.3.20240215.1.tar.gz (21 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Discarding https://files.pythonhosted.org/packages/fa/a6/df130182928f64ed890f6a590eef2485411f89b947ecb4b1843946e990e5/PyBoolector-3.2.3.20240215.1.tar.gz (from https://pypi.org/simple/pyboolector/): Requested pyboolector>=3.2.2 from https://files.pythonhosted.org/packages/fa/a6/df130182928f64ed890f6a590eef2485411f89b947ecb4b1843946e990e5/PyBoolector-3.2.3.20240215.1.tar.gz (from pyvsc==0.9.5.27214109393->-r requirements.txt (line 14)) has inconsistent version: expected '3.2.3.20240215.1', but metadata has '3.2.3'
+  Using cached PyBoolector-3.2.3.20231106.1.tar.gz (21 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Discarding https://files.pythonhosted.org/packages/f9/ea/2262f83cbb7922b5c1070bc85cf7ca90f35e4ea2d2160cd16043e11a2c73/PyBoolector-3.2.3.20231106.1.tar.gz (from https://pypi.org/simple/pyboolector/): Requested pyboolector>=3.2.2 from https://files.pythonhosted.org/packages/f9/ea/2262f83cbb7922b5c1070bc85cf7ca90f35e4ea2d2160cd16043e11a2c73/PyBoolector-3.2.3.20231106.1.tar.gz (from pyvsc==0.9.5.27214109393->-r requirements.txt (line 14)) has inconsistent version: expected '3.2.3.20231106.1', but metadata has '3.2.3'
+  Using cached PyBoolector-3.2.3.20231101.1.tar.gz (21 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Discarding https://files.pythonhosted.org/packages/6e/65/91420fedebc2c96a0137f13a7b2afa3bc45de8e81ceda83656bc780bf00f/PyBoolector-3.2.3.20231101.1.tar.gz (from https://pypi.org/simple/pyboolector/): Requested pyboolector>=3.2.2 from https://files.pythonhosted.org/packages/6e/65/91420fedebc2c96a0137f13a7b2afa3bc45de8e81ceda83656bc780bf00f/PyBoolector-3.2.3.20231101.1.tar.gz (from pyvsc==0.9.5.27214109393->-r requirements.txt (line 14)) has inconsistent version: expected '3.2.3.20231101.1', but metadata has '3.2.3'
+  Using cached PyBoolector-3.2.3.20230913.1.tar.gz (21 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Discarding https://files.pythonhosted.org/packages/c6/11/31a75fe4560de79c12f45ac7cafb5858b25699f24ce0ee03e89c22e1c1fd/PyBoolector-3.2.3.20230913.1.tar.gz (from https://pypi.org/simple/pyboolector/): Requested pyboolector>=3.2.2 from https://files.pythonhosted.org/packages/c6/11/31a75fe4560de79c12f45ac7cafb5858b25699f24ce0ee03e89c22e1c1fd/PyBoolector-3.2.3.20230913.1.tar.gz (from pyvsc==0.9.5.27214109393->-r requirements.txt (line 14)) has inconsistent version: expected '3.2.3.20230913.1', but metadata has '3.2.3'
+  Using cached PyBoolector-3.2.3.20230911.5.tar.gz (21 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Discarding https://files.pythonhosted.org/packages/b4/6c/774fd4130d45cec37468b8222f08afc9260f3abafd47f3fa47b3cf2de34f/PyBoolector-3.2.3.20230911.5.tar.gz (from https://pypi.org/simple/pyboolector/): Requested pyboolector>=3.2.2 from https://files.pythonhosted.org/packages/b4/6c/774fd4130d45cec37468b8222f08afc9260f3abafd47f3fa47b3cf2de34f/PyBoolector-3.2.3.20230911.5.tar.gz (from pyvsc==0.9.5.27214109393->-r requirements.txt (line 14)) has inconsistent version: expected '3.2.3.20230911.5', but metadata has '3.2.3'
+  Using cached PyBoolector-3.2.2.20230911.3.tar.gz (21 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Discarding https://files.pythonhosted.org/packages/94/01/6a7c8b476eefdabdeeaac30bf9227c55d6ccb0638b2573a3fe3ebff1bc4f/PyBoolector-3.2.2.20230911.3.tar.gz (from https://pypi.org/simple/pyboolector/): Requested pyboolector>=3.2.2 from https://files.pythonhosted.org/packages/94/01/6a7c8b476eefdabdeeaac30bf9227c55d6ccb0638b2573a3fe3ebff1bc4f/PyBoolector-3.2.2.20230911.3.tar.gz (from pyvsc==0.9.5.27214109393->-r requirements.txt (line 14)) has inconsistent version: expected '3.2.2.20230911.3', but metadata has '3.2.2'
+  Using cached PyBoolector-3.2.2.20230110.4.tar.gz (21 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+
+error: subprocess-exited-with-error
+  
+  × Getting requirements to build wheel did not run successfully.
+  │ exit code: 1
+  ╰─> [23 lines of output]
+      Traceback (most recent call last):
+        File "/home/caden-roell/craft-vv-student-fall2026/craft-vv-student/code/.venv/lib/python3.14/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 389, in <module>
+          main()
+          ~~~~^^
+        File "/home/caden-roell/craft-vv-student-fall2026/craft-vv-student/code/.venv/lib/python3.14/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 373, in main
+          json_out["return_val"] = hook(**hook_input["kwargs"])
+                                   ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/home/caden-roell/craft-vv-student-fall2026/craft-vv-student/code/.venv/lib/python3.14/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 143, in get_requires_for_build_wheel
+          return hook(config_settings)
+        File "/tmp/pip-build-env-rxemnkrr/overlay/lib/python3.14/site-packages/setuptools/build_meta.py", line 333, in get_requires_for_build_wheel
+          return self._get_build_requires(config_settings, requirements=[])
+                 ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/tmp/pip-build-env-rxemnkrr/overlay/lib/python3.14/site-packages/setuptools/build_meta.py", line 301, in _get_build_requires
+          self.run_setup()
+          ~~~~~~~~~~~~~~^^
+        File "/tmp/pip-build-env-rxemnkrr/overlay/lib/python3.14/site-packages/setuptools/build_meta.py", line 520, in run_setup
+          super().run_setup(setup_script=setup_script)
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/tmp/pip-build-env-rxemnkrr/overlay/lib/python3.14/site-packages/setuptools/build_meta.py", line 317, in run_setup
+          exec(code, locals())  # noqa: S102 # exec is intentional here
+          ~~~~^^^^^^^^^^^^^^^^
+        File "<string>", line 14, in <module>
+      FileNotFoundError: [Errno 2] No such file or directory: '/tmp/pip-install-fcl6fu6g/CMakeLists.txt'
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+error: subprocess-exited-with-error
+
+× Getting requirements to build wheel did not run successfully.
+│ exit code: 1
+╰─> See above for output.
+
+note: This error originates from a subprocess, and is likely not a problem with pip.
