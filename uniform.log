@@ -1,0 +1,27 @@
+make -C tb/fifo_cov SIM=verilator
+make: Entering directory '/home/caden-roell/craft-vv-student-fall2026/craft-vv-student/code/tb/fifo_cov'
+rm -f results.xml
+"make" -f Makefile results.xml
+make[1]: Entering directory '/home/caden-roell/craft-vv-student-fall2026/craft-vv-student/code/tb/fifo_cov'
+rm -f results.xml
+MODULE=test_fifo TESTCASE=test_random TOPLEVEL=fifo TOPLEVEL_LANG=verilog \
+         sim_build/Vtop    
+     -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:108  in set_program_name_in_venv        Using Python virtual environment interpreter at /home/caden-roell/.craft-vv/bin/python
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:101  in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Verilator version 5.050 2026-07-01
+     0.00ns INFO     cocotb                             Running tests with cocotb v1.9.2 from /home/caden-roell/.craft-vv/lib/python3.12/site-packages/cocotb
+     0.00ns INFO     cocotb                             Seeding Python random module with 1797193710
+     0.00ns INFO     cocotb.regression                  Found test test_fifo.test_random
+     0.00ns INFO     cocotb.regression                  running test_random (1/1)
+ 10031.00ns INFO     cocotb.regression                  test_random passed
+ 10031.00ns INFO     cocotb.regression                  **************************************************************************************
+                                                        ** TEST                          STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        **************************************************************************************
+                                                        ** test_fifo.test_random          PASS       10031.00           0.30      33296.01  **
+                                                        **************************************************************************************
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0              10031.00           0.91      11002.40  **
+                                                        **************************************************************************************
+                                                        
+- :0: Verilog $finish
+make[1]: Leaving directory '/home/caden-roell/craft-vv-student-fall2026/craft-vv-student/code/tb/fifo_cov'
+make: Leaving directory '/home/caden-roell/craft-vv-student-fall2026/craft-vv-student/code/tb/fifo_cov'

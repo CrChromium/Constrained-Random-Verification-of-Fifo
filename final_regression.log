@@ -1,0 +1,282 @@
+make -C tb/fifo_cov SIM=verilator
+make: Entering directory '/home/caden-roell/craft-vv-student-fall2026/craft-vv-student/code/tb/fifo_cov'
+rm -f results.xml
+"make" -f Makefile results.xml
+make[1]: Entering directory '/home/caden-roell/craft-vv-student-fall2026/craft-vv-student/code/tb/fifo_cov'
+rm -f results.xml
+MODULE=test_fifo TESTCASE= TOPLEVEL=fifo TOPLEVEL_LANG=verilog \
+         sim_build/Vtop    
+     -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:108  in set_program_name_in_venv        Using Python virtual environment interpreter at /home/caden-roell/.craft-vv/bin/python
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:101  in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Verilator version 5.050 2026-07-01
+     0.00ns INFO     cocotb                             Running tests with cocotb v1.9.2 from /home/caden-roell/.craft-vv/lib/python3.12/site-packages/cocotb
+     0.00ns INFO     cocotb                             Seeding Python random module with 1797194587
+     0.00ns INFO     cocotb.regression                  Found test test_fifo.test_write_full
+     0.00ns INFO     cocotb.regression                  Found test test_fifo.test_read_empty
+     0.00ns INFO     cocotb.regression                  Found test test_fifo.test_pointers
+     0.00ns INFO     cocotb.regression                  Found test test_fifo.test_read_write_empty
+     0.00ns INFO     cocotb.regression                  Found test test_fifo.test_read_write_full
+     0.00ns INFO     cocotb.regression                  Found test test_fifo.test_read_write
+     0.00ns INFO     cocotb.regression                  Found test test_fifo.test_reset_coverage
+     0.00ns INFO     cocotb.regression                  Found test test_fifo.test_random
+     0.00ns INFO     cocotb.regression                  Found test test_fifo.test_constrained_random
+     0.00ns INFO     cocotb.regression                  running test_write_full (1/9)
+   201.00ns INFO     cocotb.regression                  test_write_full passed
+   201.00ns INFO     cocotb.regression                  running test_read_empty (2/9)
+   412.00ns INFO     cocotb.regression                  test_read_empty passed
+   412.00ns INFO     cocotb.regression                  running test_pointers (3/9)
+   693.00ns INFO     cocotb.regression                  test_pointers passed
+   693.00ns INFO     cocotb.regression                  running test_read_write_empty (4/9)
+   744.00ns INFO     cocotb.regression                  test_read_write_empty passed
+   744.00ns INFO     cocotb.regression                  running test_read_write_full (5/9)
+   875.00ns INFO     cocotb.regression                  test_read_write_full passed
+   875.00ns INFO     cocotb.regression                  running test_read_write (6/9)
+   946.01ns INFO     cocotb.regression                  test_read_write passed
+   946.01ns INFO     cocotb.regression                  running test_reset_coverage (7/9)
+  1207.01ns INFO     cocotb.regression                  test_reset_coverage passed
+  1207.01ns INFO     cocotb.regression                  running test_random (8/9)
+ 11248.01ns INFO     cocotb.regression                  test_random passed
+ 11248.01ns INFO     cocotb.regression                  running test_constrained_random (9/9)
+/home/caden-roell/.craft-vv/lib/python3.12/site-packages/vsc/model/field_scalar_model.py:93: DeprecationWarning: __int__ returned non-int (type ValueInt).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+  self.val.v = int(val)
+/home/caden-roell/.craft-vv/lib/python3.12/site-packages/vsc/visitors/dist_constraint_builder.py:102: DeprecationWarning: __int__ returned non-int (type ValueInt).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+  weight = int(w.weight.val())
+/home/caden-roell/.craft-vv/lib/python3.12/site-packages/vsc/model/variable_bound_in_propagator.py:32: DeprecationWarning: __int__ returned non-int (type ValueInt).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+  else [int(e.val()),int(e.val())], self.in_e.rl))
+/home/caden-roell/.craft-vv/lib/python3.12/site-packages/vsc/model/expr_literal_model.py:42: DeprecationWarning: __int__ returned non-int (type ValueInt).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+  return btor.Const(int(self.val()), ctx_width)
+/home/caden-roell/.craft-vv/lib/python3.12/site-packages/vsc/model/solvegroup_swizzler_partsel.py:177: DeprecationWarning: __int__ returned non-int (type ValueInt).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+  ExprLiteralModel(int(val), f.is_signed, f.width))
+ 11389.01ns INFO     cocotb.fifo                        Transactions: 10, CRV Coverage: 100.00%
+ 11489.01ns INFO     cocotb.fifo                        Transactions: 20, CRV Coverage: 100.00%
+ 11589.01ns INFO     cocotb.fifo                        Transactions: 30, CRV Coverage: 100.00%
+ 11689.01ns INFO     cocotb.fifo                        Transactions: 40, CRV Coverage: 100.00%
+ 11789.01ns INFO     cocotb.fifo                        Transactions: 50, CRV Coverage: 100.00%
+ 11889.01ns INFO     cocotb.fifo                        Transactions: 60, CRV Coverage: 100.00%
+ 11989.01ns INFO     cocotb.fifo                        Transactions: 70, CRV Coverage: 100.00%
+ 12089.01ns INFO     cocotb.fifo                        Transactions: 80, CRV Coverage: 100.00%
+ 12189.01ns INFO     cocotb.fifo                        Transactions: 90, CRV Coverage: 100.00%
+ 12289.01ns INFO     cocotb.fifo                        Transactions: 100, CRV Coverage: 100.00%
+ 12389.01ns INFO     cocotb.fifo                        Transactions: 110, CRV Coverage: 100.00%
+ 12489.01ns INFO     cocotb.fifo                        Transactions: 120, CRV Coverage: 100.00%
+ 12589.01ns INFO     cocotb.fifo                        Transactions: 130, CRV Coverage: 100.00%
+ 12689.01ns INFO     cocotb.fifo                        Transactions: 140, CRV Coverage: 100.00%
+ 12789.01ns INFO     cocotb.fifo                        Transactions: 150, CRV Coverage: 100.00%
+ 12889.01ns INFO     cocotb.fifo                        Transactions: 160, CRV Coverage: 100.00%
+ 12989.01ns INFO     cocotb.fifo                        Transactions: 170, CRV Coverage: 100.00%
+ 13089.01ns INFO     cocotb.fifo                        Transactions: 180, CRV Coverage: 100.00%
+ 13189.01ns INFO     cocotb.fifo                        Transactions: 190, CRV Coverage: 100.00%
+ 13289.01ns INFO     cocotb.fifo                        Transactions: 200, CRV Coverage: 100.00%
+ 13389.01ns INFO     cocotb.fifo                        Transactions: 210, CRV Coverage: 100.00%
+ 13489.01ns INFO     cocotb.fifo                        Transactions: 220, CRV Coverage: 100.00%
+ 13589.01ns INFO     cocotb.fifo                        Transactions: 230, CRV Coverage: 100.00%
+ 13689.01ns INFO     cocotb.fifo                        Transactions: 240, CRV Coverage: 100.00%
+ 13789.01ns INFO     cocotb.fifo                        Transactions: 250, CRV Coverage: 100.00%
+ 13889.01ns INFO     cocotb.fifo                        Transactions: 260, CRV Coverage: 100.00%
+ 13989.01ns INFO     cocotb.fifo                        Transactions: 270, CRV Coverage: 100.00%
+ 14089.01ns INFO     cocotb.fifo                        Transactions: 280, CRV Coverage: 100.00%
+ 14189.01ns INFO     cocotb.fifo                        Transactions: 290, CRV Coverage: 100.00%
+ 14289.01ns INFO     cocotb.fifo                        Transactions: 300, CRV Coverage: 100.00%
+ 14389.01ns INFO     cocotb.fifo                        Transactions: 310, CRV Coverage: 100.00%
+ 14489.01ns INFO     cocotb.fifo                        Transactions: 320, CRV Coverage: 100.00%
+ 14589.01ns INFO     cocotb.fifo                        Transactions: 330, CRV Coverage: 100.00%
+ 14689.01ns INFO     cocotb.fifo                        Transactions: 340, CRV Coverage: 100.00%
+ 14789.01ns INFO     cocotb.fifo                        Transactions: 350, CRV Coverage: 100.00%
+ 14889.01ns INFO     cocotb.fifo                        Transactions: 360, CRV Coverage: 100.00%
+ 14989.01ns INFO     cocotb.fifo                        Transactions: 370, CRV Coverage: 100.00%
+ 15089.01ns INFO     cocotb.fifo                        Transactions: 380, CRV Coverage: 100.00%
+ 15189.01ns INFO     cocotb.fifo                        Transactions: 390, CRV Coverage: 100.00%
+ 15289.01ns INFO     cocotb.fifo                        Transactions: 400, CRV Coverage: 100.00%
+ 15389.01ns INFO     cocotb.fifo                        Transactions: 410, CRV Coverage: 100.00%
+ 15489.01ns INFO     cocotb.fifo                        Transactions: 420, CRV Coverage: 100.00%
+ 15589.01ns INFO     cocotb.fifo                        Transactions: 430, CRV Coverage: 100.00%
+ 15689.01ns INFO     cocotb.fifo                        Transactions: 440, CRV Coverage: 100.00%
+ 15789.01ns INFO     cocotb.fifo                        Transactions: 450, CRV Coverage: 100.00%
+ 15889.01ns INFO     cocotb.fifo                        Transactions: 460, CRV Coverage: 100.00%
+ 15989.01ns INFO     cocotb.fifo                        Transactions: 470, CRV Coverage: 100.00%
+ 16089.01ns INFO     cocotb.fifo                        Transactions: 480, CRV Coverage: 100.00%
+ 16189.01ns INFO     cocotb.fifo                        Transactions: 490, CRV Coverage: 100.00%
+ 16289.01ns INFO     cocotb.fifo                        Transactions: 500, CRV Coverage: 100.00%
+ 16389.01ns INFO     cocotb.fifo                        Transactions: 510, CRV Coverage: 100.00%
+ 16489.01ns INFO     cocotb.fifo                        Transactions: 520, CRV Coverage: 100.00%
+ 16589.01ns INFO     cocotb.fifo                        Transactions: 530, CRV Coverage: 100.00%
+ 16689.01ns INFO     cocotb.fifo                        Transactions: 540, CRV Coverage: 100.00%
+ 16789.01ns INFO     cocotb.fifo                        Transactions: 550, CRV Coverage: 100.00%
+ 16889.01ns INFO     cocotb.fifo                        Transactions: 560, CRV Coverage: 100.00%
+ 16989.01ns INFO     cocotb.fifo                        Transactions: 570, CRV Coverage: 100.00%
+ 17089.01ns INFO     cocotb.fifo                        Transactions: 580, CRV Coverage: 100.00%
+ 17189.01ns INFO     cocotb.fifo                        Transactions: 590, CRV Coverage: 100.00%
+ 17289.01ns INFO     cocotb.fifo                        Transactions: 600, CRV Coverage: 100.00%
+ 17389.01ns INFO     cocotb.fifo                        Transactions: 610, CRV Coverage: 100.00%
+ 17489.01ns INFO     cocotb.fifo                        Transactions: 620, CRV Coverage: 100.00%
+ 17589.01ns INFO     cocotb.fifo                        Transactions: 630, CRV Coverage: 100.00%
+ 17689.01ns INFO     cocotb.fifo                        Transactions: 640, CRV Coverage: 100.00%
+ 17789.01ns INFO     cocotb.fifo                        Transactions: 650, CRV Coverage: 100.00%
+ 17889.01ns INFO     cocotb.fifo                        Transactions: 660, CRV Coverage: 100.00%
+ 17989.01ns INFO     cocotb.fifo                        Transactions: 670, CRV Coverage: 100.00%
+ 18089.01ns INFO     cocotb.fifo                        Transactions: 680, CRV Coverage: 100.00%
+ 18189.01ns INFO     cocotb.fifo                        Transactions: 690, CRV Coverage: 100.00%
+ 18289.01ns INFO     cocotb.fifo                        Transactions: 700, CRV Coverage: 100.00%
+ 18389.01ns INFO     cocotb.fifo                        Transactions: 710, CRV Coverage: 100.00%
+ 18489.01ns INFO     cocotb.fifo                        Transactions: 720, CRV Coverage: 100.00%
+ 18589.01ns INFO     cocotb.fifo                        Transactions: 730, CRV Coverage: 100.00%
+ 18689.01ns INFO     cocotb.fifo                        Transactions: 740, CRV Coverage: 100.00%
+ 18789.01ns INFO     cocotb.fifo                        Transactions: 750, CRV Coverage: 100.00%
+ 18889.01ns INFO     cocotb.fifo                        Transactions: 760, CRV Coverage: 100.00%
+ 18989.01ns INFO     cocotb.fifo                        Transactions: 770, CRV Coverage: 100.00%
+ 19089.01ns INFO     cocotb.fifo                        Transactions: 780, CRV Coverage: 100.00%
+ 19189.01ns INFO     cocotb.fifo                        Transactions: 790, CRV Coverage: 100.00%
+ 19289.01ns INFO     cocotb.fifo                        Transactions: 800, CRV Coverage: 100.00%
+ 19389.01ns INFO     cocotb.fifo                        Transactions: 810, CRV Coverage: 100.00%
+ 19489.01ns INFO     cocotb.fifo                        Transactions: 820, CRV Coverage: 100.00%
+ 19589.01ns INFO     cocotb.fifo                        Transactions: 830, CRV Coverage: 100.00%
+ 19689.01ns INFO     cocotb.fifo                        Transactions: 840, CRV Coverage: 100.00%
+ 19789.01ns INFO     cocotb.fifo                        Transactions: 850, CRV Coverage: 100.00%
+ 19889.01ns INFO     cocotb.fifo                        Transactions: 860, CRV Coverage: 100.00%
+ 19989.01ns INFO     cocotb.fifo                        Transactions: 870, CRV Coverage: 100.00%
+ 20089.01ns INFO     cocotb.fifo                        Transactions: 880, CRV Coverage: 100.00%
+ 20189.01ns INFO     cocotb.fifo                        Transactions: 890, CRV Coverage: 100.00%
+ 20289.01ns INFO     cocotb.fifo                        Transactions: 900, CRV Coverage: 100.00%
+ 20389.01ns INFO     cocotb.fifo                        Transactions: 910, CRV Coverage: 100.00%
+ 20489.01ns INFO     cocotb.fifo                        Transactions: 920, CRV Coverage: 100.00%
+ 20589.01ns INFO     cocotb.fifo                        Transactions: 930, CRV Coverage: 100.00%
+ 20689.01ns INFO     cocotb.fifo                        Transactions: 940, CRV Coverage: 100.00%
+ 20789.01ns INFO     cocotb.fifo                        Transactions: 950, CRV Coverage: 100.00%
+ 20889.01ns INFO     cocotb.fifo                        Transactions: 960, CRV Coverage: 100.00%
+ 20989.01ns INFO     cocotb.fifo                        Transactions: 970, CRV Coverage: 100.00%
+ 21089.01ns INFO     cocotb.fifo                        Transactions: 980, CRV Coverage: 100.00%
+ 21189.01ns INFO     cocotb.fifo                        Transactions: 990, CRV Coverage: 100.00%
+ 21289.01ns INFO     cocotb.fifo                        Transactions: 1000, CRV Coverage: 100.00%
+ 21289.01ns INFO     cocotb.fifo                        Seed: 42
+ 21289.01ns INFO     cocotb.fifo                        Transactions: 1000
+ 21289.01ns INFO     cocotb.fifo                        Occupancy 0: 188 cycles
+ 21289.01ns INFO     cocotb.fifo                        Occupancy 1: 91 cycles
+ 21289.01ns INFO     cocotb.fifo                        Occupancy 2: 48 cycles
+ 21289.01ns INFO     cocotb.fifo                        Occupancy 3: 47 cycles
+ 21289.01ns INFO     cocotb.fifo                        Occupancy 4: 84 cycles
+ 21289.01ns INFO     cocotb.fifo                        Occupancy 5: 85 cycles
+ 21289.01ns INFO     cocotb.fifo                        Occupancy 6: 87 cycles
+ 21289.01ns INFO     cocotb.fifo                        Occupancy 7: 151 cycles
+ 21289.01ns INFO     cocotb.fifo                        Occupancy 8: 219 cycles
+ 21289.01ns INFO     cocotb.fifo                        Operations: {(1, 1): 220, (0, 1): 339, (1, 0): 378, (0, 0): 63}
+ 21289.01ns INFO     cocotb.fifo                        fifo : <cocotb_coverage.coverage.CoverItem object at 0x79ceb72bd520>, coverage=85, size=85 
+ 21289.01ns INFO     cocotb.fifo                           fifo.dropped_write : <cocotb_coverage.coverage.CoverPoint object at 0x79ceb72bde80>, coverage=2, size=2 
+ 21289.01ns INFO     cocotb.fifo                              BIN False : 1887
+ 21289.01ns INFO     cocotb.fifo                              BIN True : 200
+ 21289.01ns INFO     cocotb.fifo                           fifo.effective : <cocotb_coverage.coverage.CoverPoint object at 0x79ceb72bde20>, coverage=4, size=4 
+ 21289.01ns INFO     cocotb.fifo                              BIN 0 : 639
+ 21289.01ns INFO     cocotb.fifo                              BIN 1 : 515
+ 21289.01ns INFO     cocotb.fifo                              BIN 2 : 551
+ 21289.01ns INFO     cocotb.fifo                              BIN 3 : 382
+ 21289.01ns INFO     cocotb.fifo                           fifo.ignored_read : <cocotb_coverage.coverage.CoverPoint object at 0x79ceb72bdeb0>, coverage=2, size=2 
+ 21289.01ns INFO     cocotb.fifo                              BIN False : 1869
+ 21289.01ns INFO     cocotb.fifo                              BIN True : 218
+ 21289.01ns INFO     cocotb.fifo                           fifo.logical_wrap : <cocotb_coverage.coverage.CoverPoint object at 0x79ceb72be4e0>, coverage=4, size=4 
+ 21289.01ns INFO     cocotb.fifo                              BIN write : 66
+ 21289.01ns INFO     cocotb.fifo                              BIN read : 57
+ 21289.01ns INFO     cocotb.fifo                              BIN write_with_read : 48
+ 21289.01ns INFO     cocotb.fifo                              BIN read_with_write : 53
+ 21289.01ns INFO     cocotb.fifo                           fifo.occ_x_effective : <cocotb_coverage.coverage.CoverCross object at 0x79ceb72bdf40>, coverage=16, size=16 
+ 21289.01ns INFO     cocotb.fifo                              BIN ('empty', 0) : 190
+ 21289.01ns INFO     cocotb.fifo                              BIN ('empty', 2) : 124
+ 21289.01ns INFO     cocotb.fifo                              BIN ('near_empty', 0) : 85
+ 21289.01ns INFO     cocotb.fifo                              BIN ('near_empty', 1) : 117
+ 21289.01ns INFO     cocotb.fifo                              BIN ('near_empty', 2) : 82
+ 21289.01ns INFO     cocotb.fifo                              BIN ('near_empty', 3) : 80
+ 21289.01ns INFO     cocotb.fifo                              BIN ('middle', 0) : 162
+ 21289.01ns INFO     cocotb.fifo                              BIN ('middle', 1) : 288
+ 21289.01ns INFO     cocotb.fifo                              BIN ('middle', 2) : 278
+ 21289.01ns INFO     cocotb.fifo                              BIN ('middle', 3) : 229
+ 21289.01ns INFO     cocotb.fifo                              BIN ('near_full', 0) : 17
+ 21289.01ns INFO     cocotb.fifo                              BIN ('near_full', 1) : 45
+ 21289.01ns INFO     cocotb.fifo                              BIN ('near_full', 2) : 67
+ 21289.01ns INFO     cocotb.fifo                              BIN ('near_full', 3) : 73
+ 21289.01ns INFO     cocotb.fifo                              BIN ('full', 0) : 185
+ 21289.01ns INFO     cocotb.fifo                              BIN ('full', 1) : 65
+ 21289.01ns INFO     cocotb.fifo                           fifo.occ_x_request : <cocotb_coverage.coverage.CoverCross object at 0x79ceb7287290>, coverage=20, size=20 
+ 21289.01ns INFO     cocotb.fifo                              BIN ('empty', 0) : 31
+ 21289.01ns INFO     cocotb.fifo                              BIN ('empty', 1) : 159
+ 21289.01ns INFO     cocotb.fifo                              BIN ('empty', 2) : 65
+ 21289.01ns INFO     cocotb.fifo                              BIN ('empty', 3) : 59
+ 21289.01ns INFO     cocotb.fifo                              BIN ('near_empty', 0) : 85
+ 21289.01ns INFO     cocotb.fifo                              BIN ('near_empty', 1) : 117
+ 21289.01ns INFO     cocotb.fifo                              BIN ('near_empty', 2) : 82
+ 21289.01ns INFO     cocotb.fifo                              BIN ('near_empty', 3) : 80
+ 21289.01ns INFO     cocotb.fifo                              BIN ('middle', 0) : 162
+ 21289.01ns INFO     cocotb.fifo                              BIN ('middle', 1) : 288
+ 21289.01ns INFO     cocotb.fifo                              BIN ('middle', 2) : 278
+ 21289.01ns INFO     cocotb.fifo                              BIN ('middle', 3) : 229
+ 21289.01ns INFO     cocotb.fifo                              BIN ('near_full', 0) : 17
+ 21289.01ns INFO     cocotb.fifo                              BIN ('near_full', 1) : 45
+ 21289.01ns INFO     cocotb.fifo                              BIN ('near_full', 2) : 67
+ 21289.01ns INFO     cocotb.fifo                              BIN ('near_full', 3) : 73
+ 21289.01ns INFO     cocotb.fifo                              BIN ('full', 0) : 15
+ 21289.01ns INFO     cocotb.fifo                              BIN ('full', 1) : 35
+ 21289.01ns INFO     cocotb.fifo                              BIN ('full', 2) : 170
+ 21289.01ns INFO     cocotb.fifo                              BIN ('full', 3) : 30
+ 21289.01ns INFO     cocotb.fifo                           fifo.occupancy : <cocotb_coverage.coverage.CoverPoint object at 0x79ceb72bd010>, coverage=5, size=5 
+ 21289.01ns INFO     cocotb.fifo                              BIN empty : 314
+ 21289.01ns INFO     cocotb.fifo                              BIN near_empty : 364
+ 21289.01ns INFO     cocotb.fifo                              BIN middle : 957
+ 21289.01ns INFO     cocotb.fifo                              BIN near_full : 202
+ 21289.01ns INFO     cocotb.fifo                              BIN full : 250
+ 21289.01ns INFO     cocotb.fifo                           fifo.read_burst : <cocotb_coverage.coverage.CoverPoint object at 0x79ceb72be450>, coverage=4, size=4 
+ 21289.01ns INFO     cocotb.fifo                              BIN 1 : 409
+ 21289.01ns INFO     cocotb.fifo                              BIN 2 : 198
+ 21289.01ns INFO     cocotb.fifo                              BIN 4 : 57
+ 21289.01ns INFO     cocotb.fifo                              BIN 8 : 16
+ 21289.01ns INFO     cocotb.fifo                           fifo.request : <cocotb_coverage.coverage.CoverPoint object at 0x79ceb7dd6f60>, coverage=4, size=4 
+ 21289.01ns INFO     cocotb.fifo                              BIN 0 : 310
+ 21289.01ns INFO     cocotb.fifo                              BIN 1 : 644
+ 21289.01ns INFO     cocotb.fifo                              BIN 2 : 662
+ 21289.01ns INFO     cocotb.fifo                              BIN 3 : 471
+ 21289.01ns INFO     cocotb.fifo                           fifo.reset_occupancy : <cocotb_coverage.coverage.CoverPoint object at 0x79ceb72be2d0>, coverage=3, size=3 
+ 21289.01ns INFO     cocotb.fifo                              BIN empty : 4
+ 21289.01ns INFO     cocotb.fifo                              BIN partial : 1
+ 21289.01ns INFO     cocotb.fifo                              BIN full : 1
+ 21289.01ns INFO     cocotb.fifo                           fifo.reset_request : <cocotb_coverage.coverage.CoverPoint object at 0x79ceb72be300>, coverage=4, size=4 
+ 21289.01ns INFO     cocotb.fifo                              BIN 0 : 3
+ 21289.01ns INFO     cocotb.fifo                              BIN 1 : 1
+ 21289.01ns INFO     cocotb.fifo                              BIN 2 : 1
+ 21289.01ns INFO     cocotb.fifo                              BIN 3 : 1
+ 21289.01ns INFO     cocotb.fifo                           fifo.transition : <cocotb_coverage.coverage.CoverPoint object at 0x79ceb72bde50>, coverage=10, size=10 
+ 21289.01ns INFO     cocotb.fifo                              BIN (0, 1) : 124
+ 21289.01ns INFO     cocotb.fifo                              BIN (1, 0) : 117
+ 21289.01ns INFO     cocotb.fifo                              BIN (1, 2) : 82
+ 21289.01ns INFO     cocotb.fifo                              BIN (2, 1) : 76
+ 21289.01ns INFO     cocotb.fifo                              BIN (6, 7) : 48
+ 21289.01ns INFO     cocotb.fifo                              BIN (7, 6) : 45
+ 21289.01ns INFO     cocotb.fifo                              BIN (7, 8) : 67
+ 21289.01ns INFO     cocotb.fifo                              BIN (8, 7) : 65
+ 21289.01ns INFO     cocotb.fifo                              BIN (0, 0) : 190
+ 21289.01ns INFO     cocotb.fifo                              BIN (8, 8) : 185
+ 21289.01ns INFO     cocotb.fifo                           fifo.write_burst : <cocotb_coverage.coverage.CoverPoint object at 0x79ceb72be3c0>, coverage=4, size=4 
+ 21289.01ns INFO     cocotb.fifo                              BIN 1 : 425
+ 21289.01ns INFO     cocotb.fifo                              BIN 2 : 205
+ 21289.01ns INFO     cocotb.fifo                              BIN 4 : 62
+ 21289.01ns INFO     cocotb.fifo                              BIN 8 : 16
+ 21289.01ns INFO     cocotb.fifo                           fifo.write_data : <cocotb_coverage.coverage.CoverPoint object at 0x79ceb72be240>, coverage=3, size=3 
+ 21289.01ns INFO     cocotb.fifo                              BIN zero : 14
+ 21289.01ns INFO     cocotb.fifo                              BIN ones : 2
+ 21289.01ns INFO     cocotb.fifo                              BIN other : 864
+ 21289.01ns INFO     cocotb.fifo                        FIFO coverage: 100.00%
+ 21289.01ns INFO     cocotb.regression                  test_constrained_random passed
+ 21289.01ns INFO     cocotb.regression                  *******************************************************************************************
+                                                        ** TEST                               STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        *******************************************************************************************
+                                                        ** test_fifo.test_write_full           PASS         201.00           0.01      17050.10  **
+                                                        ** test_fifo.test_read_empty           PASS         211.00           0.01      36965.97  **
+                                                        ** test_fifo.test_pointers             PASS         281.00           0.01      36210.13  **
+                                                        ** test_fifo.test_read_write_empty     PASS          51.00           0.00      46092.16  **
+                                                        ** test_fifo.test_read_write_full      PASS         131.00           0.00      39351.00  **
+                                                        ** test_fifo.test_read_write           PASS          71.00           0.00      38680.32  **
+                                                        ** test_fifo.test_reset_coverage       PASS         261.00           0.01      31037.33  **
+                                                        ** test_fifo.test_random               PASS       10041.00           0.25      39629.68  **
+                                                        ** test_fifo.test_constrained_random   PASS       10041.00           2.24       4480.38  **
+                                                        *******************************************************************************************
+                                                        ** TESTS=9 PASS=9 FAIL=0 SKIP=0                   21289.01           3.11       6852.45  **
+                                                        *******************************************************************************************
+                                                        
+- :0: Verilog $finish
+make[1]: Leaving directory '/home/caden-roell/craft-vv-student-fall2026/craft-vv-student/code/tb/fifo_cov'
+make: Leaving directory '/home/caden-roell/craft-vv-student-fall2026/craft-vv-student/code/tb/fifo_cov'

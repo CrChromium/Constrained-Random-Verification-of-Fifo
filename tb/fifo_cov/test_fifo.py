@@ -10,10 +10,11 @@ from models.fifo_model import FifoModel
 from monitor import FifoMonitor
 from driver import FifoDriver
 from scoreboard import FifoScoreboard
-from coverage import report_coverage, coverage_db
+from coverage import report_coverage, coverage_db, crv_coverage_percentage
 
 import os
 import vsc
+import csv
 
 from collections import Counter
 from crv.transactions import FifoTransaction
@@ -126,6 +127,54 @@ async def test_read_write(dut): #Simultaneous read/write
     await run_sequence(drv, mon, sb, seq)
 
 @cocotb.test()
+async def test_reset_coverage(dut):
+    drv = FifoDriver(dut)
+    await drv.reset()
+
+    mon = FifoMonitor(dut)
+    sb = FifoScoreboard()
+
+    # Reset on empty
+    await drv.cycle(0, 0, 0, rst_n=0)
+    sb.update(mon.capture())
+
+    # Reset on non-empty
+    for i in range(DEPTH // 2):
+        await drv.cycle(1, 0, i)
+        sb.update(mon.capture())
+
+    await drv.cycle(0, 0, 0, rst_n=0)
+    sb.update(mon.capture())
+
+    # Reset on full
+    for i in range(DEPTH):
+        await drv.cycle(1, 0, i)
+        sb.update(mon.capture())
+
+    await drv.cycle(0, 0, 0, rst_n=0)
+    sb.update(mon.capture())
+
+    # Read during reset
+    await drv.cycle(0, 1, 0, rst_n=0)
+    sb.update(mon.capture())
+
+    # Write during reset
+    await drv.cycle(1, 0, 0xAA, rst_n=0)
+    sb.update(mon.capture())
+
+    # W/R during reset
+    await drv.cycle(1, 1, 0xBB, rst_n=0)
+    sb.update(mon.capture())
+
+    # Make sure it works normally after reset
+    await run_sequence(drv, mon, sb, [
+        (1, 0, 0xAB),
+        (1, 0, 0xCD),
+        (0, 1, 0),
+        (0, 1, 0)
+    ])
+
+@cocotb.test()
 async def test_random(dut): #Simultaneous read/write
     drv = FifoDriver(dut)
     await drv.reset()
@@ -165,6 +214,8 @@ async def test_constrained_random(dut):
         "Simultaneous": FifoTransaction(WIDTH, (5, 10, 10, 75))
     }
 
+    coverage_history = [(0, crv_coverage_percentage())]
+
     for i, transaction in enumerate(modes.values()):
         transaction.set_randstate(
             vsc.RandState.mkFromSeed(seed + i)
@@ -195,12 +246,14 @@ async def test_constrained_random(dut):
         obs = mon.capture()
         sb.update(obs)
 
-        if (i + 1) % 100 == 0:
-            percentage = coverage_db["fifo"].cover_percentage
+        if (i + 1) % 10 == 0 or i + 1 == cycles:
+            percentage = crv_coverage_percentage()
+
+            coverage_history.append((i + 1, percentage))
 
             dut._log.info(
                 f"Transactions: {i + 1}, "
-                f"Coverage: {percentage:.2f}%"
+                f"CRV Coverage: {percentage:.2f}%"
             )
 
     dut._log.info(f"Seed: {seed}")
@@ -213,3 +266,9 @@ async def test_constrained_random(dut):
 
     dut._log.info(f"Operations: {dict(operations)}")
     report_coverage(dut._log)
+
+    with open(f"convergence_seed{seed}.csv", "w") as f:
+        writer = csv.writer(f)
+
+        writer.writerow(["Transactions", "Coverage"])
+        writer.writerows(coverage_history)

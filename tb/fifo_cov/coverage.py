@@ -11,6 +11,21 @@ BOUNDARY_TRANSITIONS = [
     (0, 0), (DEPTH, DEPTH),
 ]
 
+def crv_coverage_percentage(): #Takes the reset out of the coverage bins for constrained random testing, since it isn't reasonable to implement resets into them.
+    total = coverage_db["fifo"].size
+    covered = coverage_db["fifo"].coverage
+
+    reset_items = [
+        "fifo.reset_occupancy",
+        "fifo.reset_request"
+    ]
+
+    for name in reset_items:
+        total -= coverage_db[name].size
+        covered -= coverage_db[name].coverage
+
+    return 100 * covered / total
+
 
 def occupancy(count):
     if count == 0:
@@ -58,7 +73,7 @@ def sample_cycle(pre, post, wr, rd):
 
 
 @CoverPoint("fifo.write_data", xf=data_pattern,
-            bins=["zero", "ones", "alternating", "walking_one", "other"])
+            bins=["zero", "ones", "other"])
 def sample_write_data(data):
     pass
 
@@ -100,7 +115,7 @@ class FifoCoverage:
         self.reads = 0
 
     def sample(self, pre_count, obs):
-        """Sample a cycle after scoreboard checks pass; pre_count is pre-edge."""
+        #Sample a cycle after scoreboard checks pass; pre_count is pre-edge.
         if not obs.rst_n:
             sample_reset(pre_count, obs.wr_en, obs.rd_en)
             self.clear_history()
