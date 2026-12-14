@@ -75,9 +75,9 @@ An untraceable test is a test nobody can defend.
 |   test_write_full   |     F2, F3, F5 - F7, F9 - F12     | directed | Matches the golden model the entire time |
 |   test_read_empty   |     F2, F3, F5, F6, F8 - F12     | directed | Matches the golden model the entire time |
 |   test_pointers   |     F2, F3, F5, F6, F9 - F12     | directed | Matches the golden model the entire time |
-|   test_read_write_empty   |     F4, F10     | directed | Matches the golden model the entire time |
-|   test_read_write_full   |     F2, F4, F5     | directed | Matches the golden model the entire time |
-|   test_read_write   |     F2, F4     | directed | Matches the golden model the entire time |
+|   test_read_write_empty   |     F4, F6, F10, F9     | directed | Matches the golden model the entire time |
+|   test_read_write_full   |     F2, F4, F5, F6, F9, F11     | directed | Matches the golden model the entire time |
+|   test_read_write   |     F2, F4, F6, F9, F11    | directed | Matches the golden model the entire time |
 |   test_reset_coverage   |     F1 - F6, F9 - F12    | directed | Matches the golden model the entire time |
 |   test_random   |     F2 - F12     | random | Matches the golden model the entire time |
 |   test_constrained_random   |     F2-F12     | random | Matches the golden model the entire time |

@@ -1,4 +1,4 @@
-# FINDINGS — <lab / project> · <your name>
+# FINDINGS — Fifo · Caden Roell
 
 > The number is the start of the argument, not the end of it. This file is
 > where you say what the number means and what it does not cover.
@@ -7,12 +7,14 @@
 
 | Pool | found | total | % |
 |------|------:|------:|--:|
-| released (practice) | | | |
-| hidden (reported at grading) | | | |
+| released (practice) | 8| 8|100% |
+| hidden (reported at grading) |?|?| ?|
 
 **Command run:**
 
 ```bash
+cd code
+just mutate fifo_cov
 ```
 
 ## Survivors
@@ -24,20 +26,20 @@ fixes.
 
 | Mutant | What it changes | Reachable by my stimulus? | Observable by my checks? | Why it survived |
 |--------|-----------------|---------------------------|--------------------------|-----------------|
-|        |                 | yes / no                  | yes / no                 |  |
+|   None     |        Nothing         | no                  | no                 | It didnt |
 
 ## What I changed, and what it bought
 
 | Change | Score before | Score after | Which survivors it caught |
 |--------|-------------:|------------:|---------------------------|
-|        |              |             |  |
+|    Nothing I changed improved the found/total because I initally got 8/8    |       8       |       8      | None |
 
 ## Residual risk
 
 What this suite still cannot catch, stated plainly. Name a fault class, not a
 mutant id — the pool is a sample, not the population.
 
-1.
-2.
+1. Cannot catch any bugs located outside of the default parameters. 
+2. Cannot catch any bugs that could occur when an operation happens during reset at a boundary
 
-**If I had another day:** <the one thing you would do next, and why that one>
+**If I had another day:** If I had another day, I would create a new cross between reset_x_occ_x_effective. This is what I would focus because that is most likely to be where any future bugs reside.
