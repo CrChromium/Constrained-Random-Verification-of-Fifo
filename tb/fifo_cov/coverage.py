@@ -51,10 +51,6 @@ def data_pattern(data):
         return "zero"
     if data == (1 << WIDTH) - 1:
         return "ones"
-    if data in (0x55, 0xAA):
-        return "alternating"
-    if data & (data - 1) == 0:
-        return "walking_one"
     return "other"
 
 
